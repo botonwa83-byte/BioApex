@@ -40,7 +40,9 @@ extension View {
             .cornerRadius(Radius.card)
             .cardShadow()
     }
-    /// iPad（regular 宽度）下限制正文最大宽度并居中，iPhone 无影响。
+    /// 宽屏（iPad / 展开的折叠屏 iPhone）下限制正文最大宽度并居中；
+    /// 窄屏（含折叠态、旋转后）自适应铺满。
+    /// 纯按可用宽度工作，不把尺寸类别当作设备机型判断，折叠/展开时平滑过渡。
     func readableWidth(_ maxWidth: CGFloat = 640) -> some View {
         modifier(ReadableWidthModifier(maxWidth: maxWidth))
     }
@@ -48,13 +50,10 @@ extension View {
 
 private struct ReadableWidthModifier: ViewModifier {
     let maxWidth: CGFloat
-    @Environment(\.horizontalSizeClass) private var sizeClass
     func body(content: Content) -> some View {
-        if sizeClass == .regular {
-            content.frame(maxWidth: maxWidth).frame(maxWidth: .infinity)
-        } else {
-            content
-        }
+        content
+            .frame(maxWidth: maxWidth)
+            .frame(maxWidth: .infinity)
     }
 }
 

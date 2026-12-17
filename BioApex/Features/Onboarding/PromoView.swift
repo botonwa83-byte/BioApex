@@ -104,12 +104,12 @@ struct PromoView: View {
                     .padding(.top, 24).padding(.horizontal, 24)
 
                     VStack(spacing: 4) {
-                        Text("BioApex · 生命登顶  v1.0.0").font(.system(size: 12)).foregroundColor(.white.opacity(0.5))
+                        Text("BioApex · 生命登顶  v1.1.0").font(.system(size: 12)).foregroundColor(.white.opacity(0.5))
                         Text("© 2026 Top King. All rights reserved.").font(.system(size: 11)).foregroundColor(.white.opacity(0.35))
                     }
                     .padding(.top, 22).padding(.bottom, 120)
                 }
-                .frame(maxWidth: 600).frame(maxWidth: .infinity)
+                .readableWidth(600)
                 .opacity(appeared ? 1 : 0).offset(y: appeared ? 0 : 24)
             }
 
@@ -126,7 +126,8 @@ struct PromoView: View {
                                 in: RoundedRectangle(cornerRadius: 16))
                     .shadow(color: Color.bioGreen.opacity(0.45), radius: 14, y: 4)
                 }
-                .frame(maxWidth: 600 - 48).padding(.horizontal, 24).padding(.bottom, 20)
+                .readableWidth(552)
+                .padding(.horizontal, 24).padding(.bottom, 20)
                 .background(
                     LinearGradient(colors: [Color(UIColor(hex6: 0x0B1A12)).opacity(0), Color(UIColor(hex6: 0x0B1A12))], startPoint: .top, endPoint: .bottom)
                         .frame(height: 120).allowsHitTesting(false), alignment: .bottom

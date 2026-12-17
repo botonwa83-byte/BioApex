@@ -16,6 +16,7 @@
 		4D36BBA6D7E44EDD98CEC2DA /* ConfusionData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F9A3A2B32767036189227B /* ConfusionData.swift */; };
 		4F9C45FEDA88919A289FD597 /* SeeLifeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442659DA3FA77ED86896E25F /* SeeLifeModels.swift */; };
 		5031F67352E252F63B344F2B /* ReviewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B863C016A0C1F4EE1F060E0 /* ReviewModels.swift */; };
+		531D457ECAE3DEE05FD98D2C /* QuestionDataHard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8EDE5203DCBFFFA708997B /* QuestionDataHard.swift */; };
 		5408D38D472A713480B84622 /* KnowledgePointDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F037B111DCF7743C63E9CDAC /* KnowledgePointDetailView.swift */; };
 		5A185599D78499A7ADF556FF /* BioApexTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15024685AED6BB2DBAEB7C94 /* BioApexTests.swift */; };
 		5DAA8CD018C50481DB37109A /* CellAtlasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E83DE094CC9962D2A3300D3D /* CellAtlasView.swift */; };
@@ -81,6 +82,7 @@
 		14C831104CE5D4AD9BC82229 /* ProcessTheaterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessTheaterView.swift; sourceTree = "<group>"; };
 		15024685AED6BB2DBAEB7C94 /* BioApexTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BioApexTests.swift; sourceTree = "<group>"; };
 		1B34CC83A4BC65E90D9FDB72 /* GeneticsData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneticsData.swift; sourceTree = "<group>"; };
+		1F8EDE5203DCBFFFA708997B /* QuestionDataHard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionDataHard.swift; sourceTree = "<group>"; };
 		26A00B454843279EF00557A6 /* InquiryLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InquiryLabView.swift; sourceTree = "<group>"; };
 		2805CED4245E47001CE1D72F /* WeaponData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponData.swift; sourceTree = "<group>"; };
 		2B9DB54CEF0A51BEF6FF0710 /* GraphAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphAnalysisView.swift; sourceTree = "<group>"; };
@@ -127,7 +129,7 @@
 		EC88064C5F002B5C047271F4 /* WeaponModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeaponModels.swift; sourceTree = "<group>"; };
 		F037B111DCF7743C63E9CDAC /* KnowledgePointDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgePointDetailView.swift; sourceTree = "<group>"; };
 		F1F48AC4109836B285E8CE05 /* QuestionData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionData.swift; sourceTree = "<group>"; };
-		F1F9D434945B01F50F6A5EA4 /* BioApex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BioApex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1F9D434945B01F50F6A5EA4 /* BioApex.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BioApex.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F49DDAAD8A989F6509DA250F /* ChallengeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeData.swift; sourceTree = "<group>"; };
 		F66E30AA6A2256CAFF6C7642 /* SeeLifeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeLifeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -150,6 +152,7 @@
 				9B2091E0E848811AF6C6B032 /* ProcessData.swift */,
 				8729CDF4FC4C46C3E41B80CF /* PurchaseManager.swift */,
 				F1F48AC4109836B285E8CE05 /* QuestionData.swift */,
+				1F8EDE5203DCBFFFA708997B /* QuestionDataHard.swift */,
 				8BEE837FFC089960FCD86063 /* QuestionManager.swift */,
 				E1AF1FD99EF824E93E0BD572 /* ReviewScheduler.swift */,
 				382145FE055927A8A015F410 /* ScaleData.swift */,
@@ -370,6 +373,8 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
 			};
 			buildConfigurationList = 0C2FC8B219372B32148FB22E /* Build configuration list for PBXProject "BioApex" */;
 			developmentRegion = en;
@@ -385,8 +390,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				CD0FAED48CD92B8DD2CE3D16 /* BioApex */,
 				468FA7D39E5B9D9E1188FCFE /* BioApexTests */,
+				CD0FAED48CD92B8DD2CE3D16 /* BioApex */,
 			);
 		};
 /* End PBXProject section */
@@ -452,6 +457,7 @@
 				61AB1D6D473EB3812A18D984 /* PromoView.swift in Sources */,
 				A016EC5CB971C91214C0D057 /* PurchaseManager.swift in Sources */,
 				A37849E1C80AE36C298EC893 /* QuestionData.swift in Sources */,
+				531D457ECAE3DEE05FD98D2C /* QuestionDataHard.swift in Sources */,
 				A78789539B50287AF91DF319 /* QuestionManager.swift in Sources */,
 				FF960660DD5243331C972244 /* QuestionModels.swift in Sources */,
 				A4E7C09BF1B76BFF48406B5D /* ReasoningModels.swift in Sources */,
@@ -532,7 +538,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_LANGUAGE = "zh-Hans";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -546,7 +552,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -563,14 +569,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = Z7F8BY55DS;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = BioApex;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -634,7 +639,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_LANGUAGE = "zh-Hans";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -654,7 +659,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -672,14 +677,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = Z7F8BY55DS;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = BioApex;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

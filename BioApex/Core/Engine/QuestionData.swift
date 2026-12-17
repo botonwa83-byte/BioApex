@@ -17,6 +17,7 @@ enum QuestionData {
         geneticsDense, homeostasisDense, ecologyDense, biotechDense,
         geneticsDense2, homeostasisDense2, homeostasisDense3, ecologyDense2, biotechDense2,
         biotechExpand, cellNucleus,
+        hard,
     ].flatMap { $0 }
 
     static func questions(for kpId: String) -> [Question] { all.filter { $0.kpId == kpId } }
